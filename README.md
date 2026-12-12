@@ -1,5 +1,9 @@
 # auto-chat-title
 
+English: A Codex plugin that auto-renames chat threads after each turn by calling a
+local gateway model (no OpenAI quota used), following the
+`category-emoji MMDD | category | topic` naming convention.
+
 Codex 会话自动命名插件：每轮对话结束（Stop hook）后，在后台调用**本地网关模型**，按
 「类别emoji MMDD | 分类 | 主题」规则更新会话标题。不消耗 OpenAI 额度。
 
