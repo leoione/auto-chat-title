@@ -1,0 +1,17 @@
+{
+  "name": "auto-chat-title",
+  "version": "0.1.0",
+  "description": "每轮对话结束后用本地模型按「emoji MMDD | 分类 | 主题」规则自动命名会话标题。",
+  "author": {
+    "name": "lei"
+  },
+  "interface": {
+    "displayName": "auto-chat-title",
+    "shortDescription": "本地模型自动命名会话标题",
+    "longDescription": "Stop Hook 触发后在后台读取最近几轮对话，调用本地网关模型，按「emoji MMDD | 分类 | 主题」规则更新标题；保护手动改名，不重复消耗模型。",
+    "developerName": "lei",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "检查 auto-chat-title 的配置和 Hook 状态。"
+  }
+}
